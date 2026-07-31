@@ -1,0 +1,11 @@
+{
+  "name": "extropian-voice",
+  "version": "0.1.0",
+  "description": "Audio capture, VAD, speech-to-text, text-to-speech",
+  "dependencies": [
+    {
+      "name": "sdl3",
+      "platform": "!emscripten"
+    }
+  ]
+}
